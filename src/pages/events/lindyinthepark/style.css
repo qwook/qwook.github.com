@@ -9,6 +9,7 @@ body {
   display: flex;
   flex-direction: row;
   gap: 50px;
+  min-width: 800px;
 }
 
 .title {
