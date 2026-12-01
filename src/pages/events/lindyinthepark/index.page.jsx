@@ -83,19 +83,19 @@ export default function Root() {
         <div>
           message me first, we might move
           <br />
-          super casual, no strict
+          &nbsp; super casual, no strict
           <br />
-          bring ur own water
+          &nbsp; &nbsp; bring ur own water
           <br />
-          dress for hot weather
+          &nbsp; &nbsp; &nbsp; dress for hot weather
           <br />
           <a href="https://maps.app.goo.gl/4KQSASkw685J3d268">bathrooms here</a>
           <br />
-          <a href="https://maps.app.goo.gl/NSegpEkjbNq9XZii9">
+          &nbsp; &nbsp; <a href="https://maps.app.goo.gl/NSegpEkjbNq9XZii9">
             "residential" ;) ;) parking here
           </a>
           <br />
-          <a href="https://maps.app.goo.gl/Yw7aEVDzZtNbTPnP9">
+          &nbsp; &nbsp; &nbsp; &nbsp; <a href="https://maps.app.goo.gl/Yw7aEVDzZtNbTPnP9">
             convenience stores
           </a>
         </div>
