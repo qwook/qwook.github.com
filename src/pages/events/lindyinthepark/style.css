@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee+Inline&display=swap");
+
+body {
+  background: rgb(243, 243, 243);
+  font-family: Georgia;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.title {
+  font-size: 80px;
+  font-family: Bungee Inline;
+  line-height: 1em;
+  color: rgb(1, 48, 124);
+  text-shadow: -5px 5px 0px rgb(186, 206, 219);
+}
+
+.right {
+  text-align: right;
+}
+
+.steps {
+  width: 50px;
+  display: inline-block;
+  vertical-align: top;
+  padding: 30px;
+}
